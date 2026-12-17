@@ -1,3 +1,5 @@
+//optimal solution for NextPermuation problem 
+
 class NextPermuation {
    public void reverseArr(int[] nums,int i,int j){
     
